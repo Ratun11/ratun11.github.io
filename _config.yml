@@ -12,7 +12,7 @@ site_theme               : "default" # The available themes options are "default
 title: "Ratun Rahman"
 title_separator: "-"
 name: &name "Ratun Rahman"
-description: &description "Personal academic website of Ratun Rahman"
+description: &description "Ratun Rahman — Quantum Computing and Machine Learning researcher working on quantum error mitigation, quantum federated learning, trustworthy AI, and distributed learning."
 
 url: "https://ratun11.github.io"
 baseurl: ""
@@ -23,12 +23,10 @@ repository: "Ratun11/ratun11.github.io"
 #               Additional customization can be done by editing /_includes/author-profile.html
 author:
   # Biographic information
-author:
-  # Biographic information
   avatar: "profile.png"
   name             : "Ratun Rahman"
   pronouns         : "he/him/his"
-  bio              : "Ph.D. Student in Computer Engineering | Quantum Computing and Distributed Systems"
+  bio              : "Ph.D. Candidate | Quantum Computing · Machine Learning · Distributed AI"
   location         : "Huntsville, AL, USA"
   employer         : "University of Alabama in Huntsville"
   uri              : # "https://sites.google.com/uah.edu/ratunrahman"
@@ -40,7 +38,7 @@ author:
   googlescholar    : "https://scholar.google.com/citations?user=3UgEN3IAAAAJ"
   inspire-hep      : # URL
   impactstory      : # URL
-  orcid            : "https://orcid.org/my-orcid?orcid=0000-0001-6718-0112"
+  orcid            : "https://orcid.org/0000-0001-6718-0112"
   semantic         : # URL
   ssrn             : # URL
   pubmed           : # URL
