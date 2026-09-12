@@ -1,78 +1,95 @@
 ---
 permalink: /
-title: "About Me"
+title: "Home"
 author_profile: true
 redirect_from:
   - /about/
   - /about.html
 ---
 
-## Education
+<div class="home-hero">
+  <p class="home-kicker">Ph.D. Candidate in Computer Engineering · University of Alabama in Huntsville</p>
+  <h1>Quantum Computing · Quantum Machine Learning · Federated Learning · Trustworthy AI</h1>
+  <p class="home-lead">I develop reliable learning methods for noisy and heterogeneous systems, with a focus on quantum machine learning, quantum error mitigation, quantum federated learning, distributed AI, and real quantum hardware.</p>
+  <p class="job-market"><strong>I am seeking Research Scientist, Research Engineer, and academic opportunities beginning January 2027.</strong></p>
+  <p>
+    <a class="btn btn--primary" href="/files/Ratun_Rahman_CV.pdf" target="_blank">CV</a>
+    <a class="btn" href="https://scholar.google.com/citations?user=3UgEN3IAAAAJ" target="_blank">Google Scholar</a>
+    <a class="btn" href="https://github.com/Ratun11" target="_blank">GitHub</a>
+    <a class="btn" href="https://www.linkedin.com/in/ratun-rahman" target="_blank">LinkedIn</a>
+    <a class="btn" href="mailto:rr0110@uah.edu">Email</a>
+  </p>
+</div>
 
-- **Ph.D. in Computer Engineering**, University of Alabama in Huntsville  
-  Quantum Computing and Distributed Systems, 2023--2026 (Expected)  
-  GPA: 3.83/4.00
+## Research Areas
 
-- **B.Sc. in Software Engineering**, Islamic University of Technology  
-  Security and Machine Learning, 2018--2022  
-  GPA: 3.62/4.00
+<div class="research-grid">
+  <div class="research-card"><h3>Noise-Resilient Quantum Machine Learning</h3><p>Quantum neural networks, QCNNs, quantum kernels, barren plateaus, noise-aware learning, and robust NISQ training.</p></div>
+  <div class="research-card"><h3>Quantum Error Mitigation & Hardware-Aware Learning</h3><p>Adaptive zero-noise extrapolation, readout mitigation, dynamical decoupling, Bayesian methods, and real-QPU experimentation.</p></div>
+  <div class="research-card"><h3>Quantum Federated & Distributed Learning</h3><p>Personalization, heterogeneity, privacy, sporadic participation, multimodal QFL, distributed quantum sensing, and SimQFL.</p></div>
+  <div class="research-card"><h3>Trustworthy AI & Federated Learning</h3><p>Personalized and probabilistic FL, multimodal learning, structured reasoning, LLM-related learning, uncertainty, and distributed AI.</p></div>
+</div>
 
-## Brief Biography
+[Explore my research →](/research/)
 
-I am a Ph.D. student in Computer Engineering at the University of Alabama
-in Huntsville, specializing in quantum computing and distributed learning
-systems. I am also a Graduate Research Assistant in the Network Intelligence
-and Security Laboratory.
+## Featured Research & Software
 
-My research focuses on developing noise-resilient quantum machine learning
-frameworks for noisy intermediate-scale quantum devices. In particular, I
-work on quantum federated learning, quantum error mitigation, zero-noise
-extrapolation, noise-aware training, personalized federated learning, and
-distributed quantum systems.
+### CMAB-ZNE — Adaptive Zero-Noise Extrapolation on Real Quantum Hardware
+**Rigetti Cepheus-1-108Q · Amazon Braket · 240 real-QPU tasks**
 
-My broader research goal is to bridge the gap between theoretical quantum
-algorithms and practical quantum applications by improving the reliability,
-scalability, and usability of quantum learning systems. I develop and
-evaluate hybrid quantum-classical frameworks using quantum simulators,
-high-performance computing environments, and real quantum hardware.
+A contextual-bandit framework that adaptively selects ZNE noise-scaling strategies using accuracy, uncertainty, and execution-cost signals. The framework was evaluated through large-scale simulator studies and real-hardware quantum inference experiments.
 
-## Research
+[Code](https://github.com/Ratun11/cmab_zne){: target="_blank" } · [Software portfolio →](/software/)
 
-My current research interests include:
+### SimQFL — Quantum Federated Learning Simulator
+A client-server simulation platform for heterogeneous and personalized quantum federated learning with QPU-level noise modeling, configurable client participation, and real-time visualization.
 
-- Quantum Machine Learning
-- Quantum Federated Learning
-- Quantum Error Mitigation
-- Distributed Quantum Systems
-- Noise-Aware Training
-- Personalized Federated Learning
-- Quantum Sensing
-- Heterogeneous Learning Systems
+[Code](https://github.com/Ratun11/SimQFL){: target="_blank" } · [Software portfolio →](/software/)
 
-I have developed several open-source quantum computing frameworks, including
-QuSenseSim, QuNoise, SimQFL, and ZNE-Rigetti. These projects support quantum
-noise simulation, distributed quantum learning, quantum sensing, error
-mitigation, visualization, and real-hardware experimentation.
+### QuNoise — Quantum Noise Simulator & Visual Analytics Platform
+A research platform for studying depolarizing, amplitude-damping, phase-damping, and readout noise together with ZNE, probabilistic error cancellation, measurement-error mitigation, and Clifford data regression.
 
-## Technical Expertise
+[Software portfolio →](/software/)
 
-- **Quantum Computing:** Variational quantum circuits, quantum machine
-  learning, quantum noise modeling, quantum sensing
-- **Error Mitigation:** Zero-noise extrapolation, readout error mitigation,
-  probabilistic error cancellation, and dynamical decoupling
-- **Distributed Learning:** Federated learning, personalized learning,
-  heterogeneous systems, and distributed quantum learning
-- **Tools:** Qiskit, Qiskit Aer, PennyLane, PyTorch, CUDA, and NumPy
-- **Programming:** Python, C++, and Rust
+### QuSenseSim — Variational Quantum Sensing Simulator
+An interactive multi-sensor quantum sensing framework with heterogeneous noise, configurable mitigation, Fisher Information analysis, and Cramér–Rao Bound evaluation.
 
-## Selected Awards & Achievements
+[Code](https://github.com/Ratun11/QuSenseSim){: target="_blank" } · [Software portfolio →](/software/)
 
-- **Alabama EPSCoR GRSP Round 21 Fellowship**, 2026--2027
-- **Mary Makima and Lester Ross Scholarship**, University of Alabama in
-  Huntsville, 2026
-- **Featured Research**, Oak Ridge National Laboratory, 2025
-- **Oral Presentation**, CVPR 2025
-- **Featured Research**, Pacific Northwest National Laboratory, 2025
+### Scalable Quantum-Kernel Malware Classification @ KAUST
+Developed a hybrid quantum-classical learning pipeline for malware-family classification on **18,836 PE samples across 23 labels**, with scalable quantum-kernel approximation and real-device validation on a Rigetti superconducting QPU through Amazon Braket.
+
+[Experience →](/experience/)
+
+## Selected Publications
+
+- **NeurIPS 2026** — *Rethinking Structured Generation: Can Graph-Based Reasoning Resolve Ambiguity?*
+- **IEEE JSAC 2026** — *Quantum Noise Mitigation with Adaptive Zero-Noise Extrapolation: A Contextual Multi-Armed Bandits Approach.*
+- **IEEE Transactions on Computers 2026** — *Tackling Heterogeneity in Quantum Federated Learning: An Integrated Sporadic-Personalized Approach.*
+- **IEEE TNNLS 2026** — *Quantum Convolutional Neural Networks: A Survey on Architectures, Applications, and Future Directions.*
+- **IEEE QCE 2026** — *Toward High-Precision Variational Quantum Sensing via Asynchronous Federated Learning.*
+- **IEEE QCE 2025** — *SimQFL: A Quantum Federated Learning Simulator with Real-Time Visualization.*
+
+[View all publications →](/publications/)
+
+## News
+
+- **Sep 2026** — Submitted *Layer-Resolved Noise Degradation and Adaptive Dynamical Decoupling in Quantum Neural Networks* to *Physical Review A*.
+- **2026** — *Rethinking Structured Generation: Can Graph-Based Reasoning Resolve Ambiguity?* accepted at NeurIPS 2026.
+- **2026** — Two papers accepted at IEEE QCE 2026 on variational quantum sensing and privacy-preserving distributed quantum sensing.
+- **2026** — Adaptive ZNE work published in *IEEE Journal on Selected Areas in Communications*.
+- **Jan–Jun 2026** — Quantum Security Research Intern at KAUST.
+- **2026** — Awarded the Alabama EPSCoR Graduate Research Scholars Program (GRSP) Fellowship.
+
+## Selected Awards & Recognition
+
+- **Alabama EPSCoR GRSP Round 21 Fellowship**, 2026–2027
+- **Mary Makima and Lester Ross Scholarship**, University of Alabama in Huntsville, 2026
+- **Oral Presentation**, CVPR Workshop, 2025
 - **Top-30 Paper Award**, Von Braun Space Exploration Symposium, 2023
-- **ICPC Selection Finalist**, Bangladesh, 2020
-- **Bronze Prize**, IUT Programming Competition, 2019
+
+[View all awards & recognition →](/awards/)
+
+## About
+
+I am a Ph.D. candidate in Computer Engineering at the University of Alabama in Huntsville and a Graduate Research Assistant in the Network Intelligence and Security Laboratory. My work spans quantum computing, quantum machine learning, federated learning, trustworthy AI, and distributed learning systems. I am particularly interested in making quantum learning more reliable under noise, device heterogeneity, finite-shot measurement, and real-hardware constraints.

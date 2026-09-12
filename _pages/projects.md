@@ -1,117 +1,84 @@
 ---
-title: "Projects"
-permalink: /projects/
+title: "Software"
+permalink: /software/
 author_profile: true
+redirect_from:
+  - /projects/
 ---
 
-This page presents selected software frameworks and experimental platforms
-that I have developed for quantum computing, quantum machine learning,
-quantum sensing, and distributed quantum learning.
+This page highlights research software and experimental platforms I have developed for quantum computing, quantum machine learning, quantum sensing, and distributed learning.
 
-## QuSenseSim
+## CMAB-ZNE
 
-**Interactive Quantum Sensing Simulation Framework — 2026**
+**Adaptive Zero-Noise Extrapolation on Real Quantum Hardware — 2026**
 
-QuSenseSim is a modular and interactive simulation framework for studying
-multi-sensor quantum sensing systems under realistic and heterogeneous noise
-conditions.
+A contextual multi-armed-bandit framework for adaptively selecting zero-noise extrapolation strategies using accuracy, uncertainty, and execution-cost signals.
 
-The framework integrates parameterized quantum circuits, adaptive noise
-injection, and personalized mitigation strategies. It enables real-time
-evaluation using Fisher Information and the Cramér–Rao Bound.
+**Hardware:** Rigetti Cepheus-1-108Q through Amazon Braket  
+**Scale:** 240 real-QPU tasks  
+**Capabilities:** circuit-folding strategies, Pauli-Z expectation estimation, uncertainty analysis, runtime tracking, and hardware-cost evaluation.
 
-Key features include:
-
-- Multiple configurable quantum sensors
-- Heterogeneous sensor noise
-- Adaptive error-mitigation strategies
-- Fisher Information analysis
-- Cramér–Rao Bound evaluation
-- Interactive visualization
-- User-controlled collaboration settings
-
-[View QuSenseSim on GitHub](https://github.com/Ratun11/QuSenseSim){: target="_blank" }
-
----
-
-## QuNoise
-
-**Quantum Noise Simulator and Visual Analytics Platform — 2026**
-
-QuNoise is a simulation and visualization platform for analyzing the effects
-of realistic quantum noise on quantum circuits and quantum learning systems.
-
-The platform supports several noise channels and mitigation methods, enabling
-users to examine model robustness, output stability, and mitigation
-performance under different NISQ conditions.
-
-Supported noise models include:
-
-- Depolarizing noise
-- Amplitude damping
-- Phase damping
-- Readout errors
-
-Supported mitigation techniques include:
-
-- Zero-noise extrapolation
-- Probabilistic error cancellation
-- Measurement error mitigation
-
-[View QuNoise on GitHub](https://github.com/Ratun11/QuNoise){: target="_blank" }
+[View CMAB-ZNE on GitHub](https://github.com/Ratun11/cmab_zne){: target="_blank" }
 
 ---
 
 ## SimQFL
 
-**Distributed Quantum Federated Learning Simulator — 2025**
+**Quantum Federated Learning Simulator — 2025–2026**
 
-SimQFL is a scalable client-server simulation framework for studying quantum
-federated learning under heterogeneous data, devices, and noise conditions.
+SimQFL is a client-server simulation framework for heterogeneous and personalized quantum federated learning with QPU-level noise models, client participation controls, aggregation, and real-time experiment visualization.
 
-The platform enables researchers to configure multiple quantum clients,
-simulate client-specific quantum noise, perform federated aggregation, and
-observe the behavior of distributed quantum learning systems.
-
-Key features include:
-
+**Key capabilities**
 - Configurable quantum clients
-- Client-level data heterogeneity
+- Non-IID and client-level heterogeneity
 - QPU-specific noise models
-- Noise-aware quantum training
-- Federated model aggregation
-- Secure aggregation support
-- Real-time training visualization
-- Convergence and performance monitoring
+- Personalized and noise-aware QFL
+- Configurable client participation
+- Real-time training and convergence visualization
 
 [View SimQFL on GitHub](https://github.com/Ratun11/SimQFL){: target="_blank" }
 
 ---
 
-## ZNE-Rigetti
+## QuNoise
 
-**Real-Hardware Quantum Noise Mitigation on Rigetti QPU — 2026**
+**Quantum Noise Simulator & Visual Analytics Platform — 2026**
 
-ZNE-Rigetti is a real-hardware quantum error-mitigation framework developed
-using Amazon Braket and the Rigetti Cepheus-1-108Q superconducting quantum
-processor.
+QuNoise is a research platform for analyzing how realistic quantum noise reshapes circuit outputs, model behavior, and latent representations.
 
-The framework implements zero-noise extrapolation using multiple
-circuit-folding scales and supports task-level tracking of quantum hardware
-executions.
+**Noise models**
+- Depolarizing noise
+- Amplitude damping
+- Phase damping
+- Readout errors
 
-The real-device experiments include:
+**Mitigation methods**
+- Zero-noise extrapolation
+- Probabilistic error cancellation
+- Measurement error mitigation
+- Clifford data regression
 
-- Multiple zero-noise extrapolation arms
-- Pauli-Z expectation-value estimation
-- Circuit-folding scale comparison
-- Accuracy and loss evaluation
-- Entropy and reward analysis
-- Runtime tracking
-- Hardware-cost analysis
-- CIFAR-10 quantum inference experiments
+The platform also supports fidelity and feature-map visualization for interpreting noise-induced degradation.
 
-The project completed 240 real-QPU tasks, enabling practical evaluation of
-quantum error mitigation under real NISQ execution constraints.
+---
 
-[View ZNE-Rigetti on GitHub](https://github.com/Ratun11/zne-rigetti-real-quantum-device){: target="_blank" }
+## QuSenseSim
+
+**Variational Quantum Sensing Simulator — 2025–2026**
+
+QuSenseSim is an interactive multi-sensor quantum sensing framework supporting heterogeneous sensing conditions, quantum noise, mitigation workflows, Fisher Information analysis, and Cramér–Rao Bound evaluation.
+
+[View QuSenseSim on GitHub](https://github.com/Ratun11/QuSenseSim){: target="_blank" }
+
+---
+
+## Scalable Quantum-Kernel Malware Classification
+
+**KAUST Quantum Security Research — 2026**
+
+Developed an end-to-end hybrid quantum-classical pipeline for large-scale malware-family classification using supervised feature projection, fidelity-based quantum kernels, Nyström approximation, and multiclass ridge classification.
+
+**Evaluation scale:** 18,836 PE samples across 23 labels  
+**Validation:** repeated stratified splits, strong classical baselines, ablation studies, statistical testing, and real-device validation on a Rigetti superconducting QPU through Amazon Braket.
+
+The associated first-author manuscript is currently under revision at *IEEE Transactions on Dependable and Secure Computing (TDSC)*.

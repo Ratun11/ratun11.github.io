@@ -6,42 +6,29 @@ redirect_from:
   - /resume/
 ---
 
-My current curriculum vitae is available below.
+## Academic Curriculum Vitae
 
-[**View or Download My CV**](/files/Ratun_Rahman_CV.pdf){: .btn .btn--primary target="_blank" }
+My full academic CV includes publications, manuscripts under review, research appointments, research software, awards, professional service, and collaborations.
 
-## Research Profile
+[**View or Download Academic CV**](/files/Ratun_Rahman_CV.pdf){: .btn .btn--primary target="_blank" }
 
-I am a Ph.D. student in Computer Engineering at the University of Alabama
-in Huntsville, specializing in quantum computing and distributed learning
-systems. My research focuses on noise-resilient quantum machine learning,
-quantum federated learning, quantum error mitigation, personalized
-federated learning, and distributed quantum sensing.
+## Career Focus
 
-## Education
+I am seeking opportunities beginning **January 2027** in:
 
-### University of Alabama in Huntsville
-
-**Ph.D. in Computer Engineering**  
-Quantum Computing and Distributed Systems  
-August 2023–December 2026 (Expected)
-
-### Islamic University of Technology
-
-**B.Sc. in Software Engineering**  
-Security and Machine Learning  
-January 2018–May 2022
+- Quantum Research Scientist / Quantum Machine Learning Scientist
+- Quantum Research Engineer / Quantum Software Research
+- AI & Machine Learning Research Scientist
+- Research-focused academic and faculty positions
 
 ## Research Areas
 
 - Quantum Machine Learning
+- Quantum Error & Noise Mitigation
 - Quantum Federated Learning
-- Quantum Error Mitigation
-- Distributed Quantum Systems
-- Quantum Sensing
-- Personalized Federated Learning
-- Heterogeneous Learning Systems
+- Variational Quantum Algorithms and Quantum Sensing
+- Federated / Distributed Learning
+- Trustworthy AI and Probabilistic Learning
+- Structured and Graph-Based Reasoning
 
-For complete information about my publications, projects, research
-experience, technical expertise, and awards, please view the PDF version
-of my CV.
+For my most recent publications, see [Google Scholar](https://scholar.google.com/citations?user=3UgEN3IAAAAJ){: target="_blank" }.
